@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Exercice 7</h1>
+    <h2> Calculatrice de cercle</h2>
+    <div id="rayon"></div>
+    <div id="perimetre"></div>
+    <div id="surface"></div>
+    <script>
+      const PI=Math.PI;
+      let rayon=prompt("Donner le rayon en (cm) :");
+      rayon = Number(rayon);
+      let perimetre=2*PI*rayon;
+      let surface=PI*rayon*rayon;
+      document.getElementById("rayon").innerHTML = `Rayon : ${rayon} cm`;
+      document.getElementById("perimetre").innerHTML = `Périmètre : ${perimetre.toFixed(2)} cm`;
+      document.getElementById("surface").innerHTML = `Surface : ${surface.toFixed(2)} cm²`;
+    </script>
+  </body>
+</html>
